@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GENTLEMEN — Luxury Men's Salon &amp; Grooming | Kerala, India</title>
+  <meta
+    name="description"
+    content="Experience the art of modern men's grooming in Kerala, India. Classic haircuts, precision fades, beard styling, hair spa, and premium grooming services in INR."
+  />
+  <meta name="geo.region" content="IN-KL" />
+  <meta name="geo.placename" content="Kerala, India" />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter+Tight:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Minimal Fixed Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="brand-mark" aria-label="GENTLEMEN Home">
+        <span class="brand-word">GENTLEMEN</span>
+        <span class="brand-sub">Kerala, India</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#home" class="nav-link is-active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+          <li><a href="#gallery" class="nav-link" data-section="gallery">Our Gallery</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-nav-book" data-open-booking>
+          Book Now
+        </button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-meta">
+        <span>Kerala, India</span>
+        <span>Est. 2018</span>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link" data-close-drawer><span>01</span>Home</a></li>
+          <li><a href="#about" class="mobile-nav-link" data-close-drawer><span>02</span>About</a></li>
+          <li><a href="#services" class="mobile-nav-link" data-close-drawer><span>03</span>Services</a></li>
+          <li><a href="#gallery" class="mobile-nav-link" data-close-drawer><span>04</span>Our Gallery</a></li>
+          <li><a href="#contact" class="mobile-nav-link" data-close-drawer><span>05</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-foot">
+        <button type="button" class="btn-primary btn-full" data-open-booking data-close-drawer>
+          <span>Book Your Appointment</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+        <p class="mobile-drawer-statement">Crafted for the modern gentleman. <em>Precision. Style. Confidence.</em></p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero Section — Pure Black Editorial Poster Composition -->
+    <section class="hero" id="home" aria-label="Gentlemen Grooming House">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-portrait.jpg"
+          alt=""
+          class="hero-image"
+          id="heroImage"
+          loading="eager"
+          decoding="async"
+        />
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-top-meta">
+          <span class="meta-label">House of Bespoke Grooming</span>
+          <span class="meta-divider" aria-hidden="true"></span>
+          <span class="meta-label meta-accent">Kerala, India</span>
+        </div>
+
+        <div class="hero-headline-wrap">
+          <h1 class="hero-headline" aria-label="GENTLEMEN">
+            GENTLEMEN
+          </h1>
+        </div>
+
+        <div class="hero-bottom-grid">
+          <div class="hero-copy-col">
+            <p class="hero-supporting">
+              More than a haircut. It’s a statement.
+            </p>
+            <p class="hero-description">
+              Experience the art of modern men’s grooming. From precision haircuts and classic fades
+              to premium beard styling, discover a space where craftsmanship meets confidence.
+            </p>
+            <div class="hero-ctas">
+              <button type="button" class="btn-primary" data-open-booking>
+                <span>Book Your Appointment</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+              <a href="#services" class="btn-secondary">
+                <span>Explore Our Services</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-statement-col">
+            <p class="statement-upper">Crafted for the modern gentleman.</p>
+            <p class="statement-lower">Precision. Style. Confidence.</p>
+            <div class="statement-meta">
+              <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+                <span>Scroll</span>
+                <span class="scroll-line" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Heritage & Craftsmanship -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 — The House</span>
+          <h2 id="about-heading" class="section-title">
+            Quiet mastery,<br />
+            <em>tailored to the individual.</em>
+          </h2>
+        </div>
+
+        <div class="about-editorial-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-copy">
+              Crafted for discerning gentlemen in Kerala, India, GENTLEMEN brings timeless barbering
+              discipline into a serene, contemporary sanctuary.
+            </p>
+            <p class="body-copy">
+              Every appointment begins with an unhurried consultation—studying bone structure, growth
+              direction, and personal cadence before a single blade or shear is lifted. No rushed
+              chairs, no excess noise: just disciplined execution, steamed towels, Japanese steel,
+              and bespoke botanical formulations.
+            </p>
+
+            <div class="stats-row" aria-label="Salon highlights">
+              <div class="stat-item">
+                <span class="stat-value">12</span>
+                <span class="stat-label">Master Barbers</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">25–60</span>
+                <span class="stat-label">Minute Sessions</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">01</span>
+                <span class="stat-label">Kerala Flagship</span>
+              </div>
+            </div>
+
+            <div class="about-action">
+              <button type="button" class="btn-secondary" data-open-booking>
+                <span>Reserve a Private Chair</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+
+          <figure class="about-feature-plate reveal">
+            <div class="image-frame frame-portrait">
+              <img
+                src="assets/details-barber.jpg"
+                alt="Master barber performing precision scissor-over-comb work — Details Define the Look"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="plate-caption">
+              <span>Plate I — Scissor-over-comb discipline</span>
+              <span class="plate-accent">Kerala, India</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="about-interior-band reveal">
+          <figure>
+            <div class="image-frame frame-wide">
+              <img
+                src="assets/interior-salon.jpg"
+                alt="Architectural black-and-white interior of the Gentlemen luxury grooming lounge"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="plate-caption">
+              <span>The Main Salon — Smoked glass, honed basalt &amp; brushed brass</span>
+              <span class="plate-accent">Kerala, India</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Menu -->
+    <section class="section services" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="services-top reveal">
+          <div>
+            <span class="eyebrow">02 — Menu of Services</span>
+            <h2 id="services-heading" class="section-title">
+              Precision grooming,<br />
+              <em>executed without hurry.</em>
+            </h2>
+          </div>
+
+          <div class="currency-switch" role="note" aria-label="Prices displayed in Indian Rupees">
+            <span class="currency-btn is-active" data-currency-badge>INR ₹</span>
+          </div>
+        </div>
+
+        <div class="service-filters reveal" role="tablist" aria-label="Filter services by category">
+          <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+            All Services
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="cuts">
+            Hair &amp; Fades
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="beard">
+            Beard &amp; Shave
+          </button>
+          <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="rituals">
+            Signature Rituals
+          </button>
+        </div>
+
+        <div class="services-ledger reveal" id="servicesLedger">
+          <!-- Hair & Fades -->
+          <article class="service-row" data-category="cuts">
+            <div class="service-index">01</div>
+            <div class="service-info">
+              <h3>Classic Haircut</h3>
+              <p>Consultation, precision scissor &amp; clipper cut, invigorating wash, clean neckline finish, and natural styling.</p>
+            </div>
+            <div class="service-duration">35 min</div>
+            <div class="service-price" data-service-price="Classic Haircut">₹250</div>
+            <button type="button" class="service-book-link" data-book-service="Classic Haircut">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-row" data-category="cuts">
+            <div class="service-index">02</div>
+            <div class="service-info">
+              <h3>Premium Haircut</h3>
+              <p>Tailored haircut designed around face shape and hair texture, hot-towel neck finish, scalp refresh, and matte styling.</p>
+            </div>
+            <div class="service-duration">45 min</div>
+            <div class="service-price" data-service-price="Premium Haircut">₹400</div>
+            <button type="button" class="service-book-link" data-book-service="Premium Haircut">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-row" data-category="cuts">
+            <div class="service-index">03</div>
+            <div class="service-info">
+              <h3>Architectural Skin Fade</h3>
+              <p>Seamless zero-to-crown graduation crafted with foil precision, textured top refinement, and contoured hairline detailing.</p>
+            </div>
+            <div class="service-duration">45 min</div>
+            <div class="service-price" data-service-price="Architectural Skin Fade">₹450</div>
+            <button type="button" class="service-book-link" data-book-service="Architectural Skin Fade">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <!-- Beard & Shave -->
+          <article class="service-row" data-category="beard">
+            <div class="service-index">04</div>
+            <div class="service-info">
+              <h3>Beard Trim</h3>
+              <p>Precision beard shaping, crisp cheek and neckline definition, warm towel finish, and nourishing beard oil conditioning.</p>
+            </div>
+            <div class="service-duration">25 min</div>
+            <div class="service-price" data-service-price="Beard Trim">₹200</div>
+            <button type="button" class="service-book-link" data-book-service="Beard Trim">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-row" data-category="beard">
+            <div class="service-index">05</div>
+            <div class="service-info">
+              <h3>Traditional Hot-Towel Wet Shave</h3>
+              <p>Triple-towel steam ritual, rich lather, two-pass straight-razor shave, chilled compress, and soothing aftershave balm.</p>
+            </div>
+            <div class="service-duration">40 min</div>
+            <div class="service-price" data-service-price="Traditional Hot-Towel Wet Shave">₹350</div>
+            <button type="button" class="service-book-link" data-book-service="Traditional Hot-Towel Wet Shave">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <!-- Signature Rituals -->
+          <article class="service-row" data-category="rituals">
+            <div class="service-index">06</div>
+            <div class="service-info">
+              <h3>Haircut &amp; Beard Styling</h3>
+              <p>Signature haircut paired with precision beard shaping, hot-towel finish, scalp refresh, and bespoke styling.</p>
+            </div>
+            <div class="service-duration">60 min</div>
+            <div class="service-price" data-service-price="Haircut & Beard Styling">₹550</div>
+            <button type="button" class="service-book-link" data-book-service="Haircut & Beard Styling">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-row" data-category="rituals">
+            <div class="service-index">07</div>
+            <div class="service-info">
+              <h3>Hair Spa</h3>
+              <p>Deep-conditioning nourishment, steam therapy, relaxing head and shoulder massage, and revitalising scalp treatment.</p>
+            </div>
+            <div class="service-duration">45 min</div>
+            <div class="service-price" data-service-price="Hair Spa">₹800</div>
+            <button type="button" class="service-book-link" data-book-service="Hair Spa">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+
+          <article class="service-row" data-category="rituals">
+            <div class="service-index">08</div>
+            <div class="service-info">
+              <h3>Hair Colouring</h3>
+              <p>Refined ammonia-free global colour or natural grey blending tailored to skin tone, finished with a protective wash and style.</p>
+            </div>
+            <div class="service-duration">60 min</div>
+            <div class="service-price" data-service-price="Hair Colouring">₹1,000</div>
+            <button type="button" class="service-book-link" data-book-service="Hair Colouring">
+              <span>Book</span><span class="arrow" aria-hidden="true">→</span>
+            </button>
+          </article>
+        </div>
+
+        <div class="services-footnote reveal">
+          <p>All appointments include complimentary single-origin espresso, chilled mineral water, and private coat check.</p>
+          <button type="button" class="btn-primary" data-open-booking>
+            <span>Book Your Appointment</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Gallery -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header gallery-header reveal">
+          <div>
+            <span class="eyebrow">03 — Our Gallery</span>
+            <h2 id="gallery-heading" class="section-title">
+              Studies in craft<br />
+              <em>and silhouette.</em>
+            </h2>
+          </div>
+          <p class="gallery-intro">
+            Monochrome documentation from our salon chairs in Kerala, India. Select any frame to view in detail.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            type="button"
+            class="gallery-item gallery-item-tall reveal"
+            data-lightbox-src="assets/fade-craft.jpg"
+            data-lightbox-title="Architectural Taper & Skin Fade"
+            data-lightbox-meta="Plate 01 · Precision Hair Work · Kerala, India"
+            aria-label="Inspect Plate 01: Architectural Taper and Skin Fade"
+          >
+            <img src="assets/fade-craft.jpg" alt="Razor-sharp classic tapered skin fade on black background" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="overlay-plate">Plate 01</span>
+              <span class="overlay-title">Architectural Taper</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-lightbox-src="assets/beard-shave.jpg"
+            data-lightbox-title="Hot-Towel Straight Razor Ritual"
+            data-lightbox-meta="Plate 02 · Traditional Wet Shave · Kerala, India"
+            aria-label="Inspect Plate 02: Hot-Towel Straight Razor Ritual"
+          >
+            <img src="assets/beard-shave.jpg" alt="Master barber executing a straight-razor hot-towel wet shave" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="overlay-plate">Plate 02</span>
+              <span class="overlay-title">The Wet Shave</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-lightbox-src="assets/tools-flatlay.jpg"
+            data-lightbox-title="Instruments of Discipline"
+            data-lightbox-meta="Plate 03 · Japanese Steel & Horn Comb · Archive"
+            aria-label="Inspect Plate 03: Instruments of Discipline"
+          >
+            <img src="assets/tools-flatlay.jpg" alt="Minimalist Japanese barber shears, horn comb, and razor on dark slate" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="overlay-plate">Plate 03</span>
+              <span class="overlay-title">Tools of the Craft</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-lightbox-src="assets/details-barber.jpg"
+            data-lightbox-title="Details Define the Look"
+            data-lightbox-meta="Plate 04 · Scissor-Over-Comb Technique · Kerala, India"
+            aria-label="Inspect Plate 04: Details Define the Look"
+          >
+            <img src="assets/details-barber.jpg" alt="Close-up black-and-white scissor-over-comb haircut — Details Define the Look" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="overlay-plate">Plate 04</span>
+              <span class="overlay-title">Details Define the Look</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item gallery-item-wide reveal"
+            data-lightbox-src="assets/interior-salon.jpg"
+            data-lightbox-title="The Grooming Lounge"
+            data-lightbox-meta="Plate 05 · Interior Architecture · Kerala, India"
+            aria-label="Inspect Plate 05: The Grooming Lounge"
+          >
+            <img src="assets/interior-salon.jpg" alt="Minimalist luxury men's salon interior in monochrome" loading="lazy" />
+            <span class="gallery-overlay">
+              <span class="overlay-plate">Plate 05</span>
+              <span class="overlay-title">The Lounge Architecture</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Houses -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-details reveal">
+            <span class="eyebrow">04 — Visit &amp; Inquiries</span>
+            <h2 id="contact-heading" class="section-title">
+              Kerala, India.<br />
+              <em>One standard.</em>
+            </h2>
+
+            <div class="houses-grid">
+              <div class="house-card">
+                <h3>Kerala, India</h3>
+                <address>
+                  [Street Address]<br />
+                  [City / Area], Kerala, India<br />
+                  [PIN Code]
+                </address>
+                <p class="house-hours">Phone: [Add Salon Number]</p>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Kerala%2C+India" target="_blank" rel="noopener noreferrer" class="house-link">View on Google Maps →</a>
+              </div>
+
+              <div class="house-card">
+                <h3>Hours &amp; Appointments</h3>
+                <address>
+                  Mon–Sun: [Opening Hours]<br />
+                  Walk-ins &amp; Private Bookings
+                </address>
+                <p class="house-hours">Prices listed in Indian Rupees (₹ / INR).</p>
+                <button type="button" class="house-link" data-open-booking>Reserve a Chair →</button>
+              </div>
+            </div>
+
+            <div class="contact-direct">
+              <span class="meta-label">Concierge Desk</span>
+              <a href="mailto:concierge@gentlemen-house.com" class="direct-email">
+                concierge@gentlemen-house.com
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <p class="form-eyebrow">Private Inquiry</p>
+            <p class="form-intro">
+              For wedding parties, executive group bookings, or after-hours private suite access,
+              leave a brief note below.
+            </p>
+
+            <form id="contactForm" class="editorial-form" novalidate>
+              <div class="field-group">
+                <label for="contactName">Full Name</label>
+                <input type="text" id="contactName" name="name" placeholder="Your full name" autocomplete="name" required />
+              </div>
+
+              <div class="field-row">
+                <div class="field-group">
+                  <label for="contactEmail">Email Address</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="name@example.com" autocomplete="email" required />
+                </div>
+                <div class="field-group">
+                  <label for="contactLocation">Salon Location</label>
+                  <select id="contactLocation" name="location">
+                    <option value="Kerala, India">Kerala, India</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="How may our concierge assist you?" required></textarea>
+              </div>
+
+              <p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+
+              <button type="submit" class="btn-primary btn-full">
+                <span>Send Private Inquiry</span>
+                <span class="arrow" aria-hidden="true">→</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-statement">
+          <p class="statement-upper">Crafted for the modern gentleman.</p>
+          <p class="statement-lower">Precision. Style. Confidence.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Our Gallery</a>
+          <a href="#contact">Contact</a>
+          <button type="button" class="footer-book" data-open-booking>Book Now</button>
+        </nav>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">GENTLEMEN</div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> GENTLEMEN Grooming House. All rights reserved.</span>
+        <span>Kerala, India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Appointment Dialog -->
+  <dialog class="modal-dialog booking-dialog" id="bookingDialog" aria-labelledby="bookingTitle">
+    <div class="dialog-panel">
+      <div class="dialog-header">
+        <div>
+          <span class="eyebrow">Private Reservation</span>
+          <h2 id="bookingTitle">Book Your Appointment</h2>
+        </div>
+        <button type="button" class="dialog-close" data-close-dialog="bookingDialog" aria-label="Close booking dialog">
+          ×
+        </button>
+      </div>
+
+      <form id="bookingForm" class="editorial-form" novalidate>
+        <div class="field-row">
+          <div class="field-group">
+            <label for="bookHouse">Salon Location</label>
+            <select id="bookHouse" name="house" required>
+              <option value="Kerala, India">Kerala, India</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="bookBarber">Master Barber</label>
+            <select id="bookBarber" name="barber" required>
+              <option value="First Available Master">First Available Master</option>
+              <option value="Senior Barber (Cuts &amp; Fades)">Senior Barber (Cuts &amp; Fades)</option>
+              <option value="Master Stylist (Hair Spa &amp; Restyle)">Master Stylist (Hair Spa &amp; Restyle)</option>
+              <option value="Grooming Specialist (Beard &amp; Shave)">Grooming Specialist (Beard &amp; Shave)</option>
+              <option value="Colour Specialist">Colour Specialist</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="bookService">Service</label>
+          <select id="bookService" name="service" required>
+            <option value="Classic Haircut">Classic Haircut — 35 min · ₹250</option>
+            <option value="Premium Haircut">Premium Haircut — 45 min · ₹400</option>
+            <option value="Architectural Skin Fade">Architectural Skin Fade — 45 min · ₹450</option>
+            <option value="Beard Trim">Beard Trim — 25 min · ₹200</option>
+            <option value="Traditional Hot-Towel Wet Shave">Traditional Hot-Towel Wet Shave — 40 min · ₹350</option>
+            <option value="Haircut & Beard Styling">Haircut &amp; Beard Styling — 60 min · ₹550</option>
+            <option value="Hair Spa">Hair Spa — 45 min · ₹800</option>
+            <option value="Hair Colouring">Hair Colouring — 60 min · ₹1,000</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="bookDate">Preferred Date</label>
+            <input type="date" id="bookDate" name="date" required />
+          </div>
+          <div class="field-group">
+            <label for="bookTime">Preferred Time</label>
+            <select id="bookTime" name="time" required>
+              <option value="09:30">09:30</option>
+              <option value="11:00">11:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:30">14:30</option>
+              <option value="16:00">16:00</option>
+              <option value="17:30">17:30</option>
+              <option value="19:00">19:00</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field-group">
+            <label for="bookName">Full Name</label>
+            <input type="text" id="bookName" name="clientName" placeholder="Your full name" required />
+          </div>
+          <div class="field-group">
+            <label for="bookPhone">Phone or Email</label>
+            <input type="text" id="bookPhone" name="clientContact" placeholder="+91 XXXXX XXXXX / email@domain.com" required />
+          </div>
+        </div>
+
+        <p class="form-feedback" id="bookingFeedback" role="status" aria-live="polite"></p>
+
+        <div class="booking-summary">
+          <div>
+            <span class="summary-label">Selected Duration &amp; Rate</span>
+            <span class="summary-value" id="bookingSummaryText">35 min · ₹250 (INR)</span>
+          </div>
+          <button type="submit" class="btn-primary">
+            <span>Confirm Reservation</span>
+            <span class="arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="booking-confirmation" id="bookingConfirmation" hidden>
+        <span class="eyebrow">Reservation Confirmed</span>
+        <h3>We look forward to welcoming you.</h3>
+        <p id="bookingConfirmSummary"></p>
+        <p class="ref-code">Reference: <strong id="bookingRef"></strong></p>
+        <button type="button" class="btn-secondary" id="resetBookingBtn">
+          <span>Book Another Appointment</span>
+          <span class="arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Gallery Lightbox Dialog -->
+  <dialog class="modal-dialog lightbox-dialog" id="lightboxDialog" aria-label="Gallery image viewer">
+    <div class="lightbox-panel">
+      <button type="button" class="dialog-close lightbox-close" data-close-dialog="lightboxDialog" aria-label="Close gallery viewer">
+        ×
+      </button>
+      <div class="lightbox-media">
+        <img id="lightboxImage" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxMeta"></p>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="lightbox-nav-btn" id="lightboxPrev" aria-label="Previous image">←</button>
+          <button type="button" class="lightbox-nav-btn" id="lightboxNext" aria-label="Next image">→</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
